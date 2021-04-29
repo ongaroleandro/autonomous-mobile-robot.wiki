@@ -1,3 +1,6 @@
 * [OdometryHandler](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/OdometryHandler)
   * [DataProcessor](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/OdometryHandler#dataprocessor)
   * [Publisher](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/OdometryHandler#publisher)
+* [Creating a map](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Creating-a-map)
+  * [gmapping](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Creating-a-map#gmapping)
+  * [Saving a map](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Creating-a-map#saving-a-map)
