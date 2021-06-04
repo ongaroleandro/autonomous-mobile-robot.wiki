@@ -1,9 +1,3 @@
-* [Calculating the pose from odometry](#calculating-the-pose-from-odometry)  
-  * [First iteration of python code](#first-iteration-of-python-code)  
-  * [Second iteration of python code](#second-iteration-of-python-code)
-* [Calculating the twist from odometry](#calculating-the-twist-from-odometry)
-* [Publishing odometry information](#publishing-odometry-information) 
-
 ## Calculating the pose from odometry
 
 The calculation of the pose will be done by a separtate subscriber node, which subscribes to our arduino data publisher.
