@@ -12,7 +12,6 @@
       * [RTABMAP_ros](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Installing-the-software#rtabmap_ros)
     * [RTABMAP on laptop](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Installing-the-software#rtabmap-on-laptop)
     * [Testing RTABMAP](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Installing-the-software#testing-rtabmap)
-
 * [Publishing odometry without using classes](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Publishing-odometry-without-using-classes)
   * [Calculating the pose from odometry](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Publishing-odometry-without-using-classes#calculating-the-pose-from-odometry)
     * [First iteration of python code](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Publishing-odometry-without-using-classes#first-iteration-of-python-code)
