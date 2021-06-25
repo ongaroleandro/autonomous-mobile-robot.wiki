@@ -1,6 +1,3 @@
-* [OdometryHandler](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/OdometryHandler)
-  * [DataProcessor](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/OdometryHandler#dataprocessor)
-  * [Publisher](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/OdometryHandler#publisher)
 * [Installing the software](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Installing-the-software)  
   * [Setting up ROS melodic](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Installing-the-software#setting-up-ros-melodic)
     * [ROS on rpi](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Installing-the-software#ros-on-rpi)
