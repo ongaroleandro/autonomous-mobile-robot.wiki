@@ -6,9 +6,11 @@ With the Cartesian equation of a circle we can calculate a set of points for the
 
 Luckily, this is pretty straightforward. We need to take the dot-product of each point with the rotation matrix from frame X1,Y1 to X2,Y2. This rotation matrix is simply the projection of the X1,Y1 frame onto the X2,Y2 frame. The first column of this rotation matrix will be the projection of the X1-axis onto the X2-axis and the Y2-axis. The second column is the projection of the Y1-axis onto the X2-axis and the Y2-axis. This gives us:
 
-![rotation_matrix](https://miro.medium.com/max/364/1*hI-STyaLV9JoFe0ed2yLwA.png)
+![rotation_matrix](https://github.com/ongaroleandro/autonomous-mobile-robot/blob/main/media/footprint_rotmat.png)
  
 And thus the points expressed with respect to the X1,Y1 frame can be mapped to the X2,Y2 frame as follows:
+
+![mapping](https://github.com/ongaroleandro/autonomous-mobile-robot/blob/main/media/footprint_equatation.png)
 
 The python code to calculate the points:
 
