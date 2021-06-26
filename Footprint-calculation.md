@@ -1,30 +1,32 @@
-The shape of the robot is a half circle with a rectangular bit stuck on top.
+The shape of the robot is a half circle with a rectangular bit stuck on top:
 
 ![footprint_axis](https://github.com/ongaroleandro/autonomous-mobile-robot/blob/main/media/footprint_axis.png)
 
-With the Cartesian equation of a circle we can calculate a set of points for the bottom half the robot. These points will be expressed with respect to the X1,Y1 coordinate axis. Our robot uses the X2,Y2 axis, so we will need to convert these points to the robot axis.
+With the Cartesian equation of a circle we can calculate a set of points for the bottom half the robot. These points will be expressed with respect to the X1,Y1 coordinate axis. Our robot uses the X2,Y2 axis, so we will need to map these points to the robot axis.
 
-Luckily, this is pretty straightforward. We need to take the dot-product of each point with the rotation matrix for a rotation about the z-axis. Since the base footprint is located in the XY-plane, this rotation matrix simplifies to: 
+Luckily, this is pretty straightforward. We need to take the dot-product of each point with the rotation matrix from frame X1,Y1 to X2,Y2. This rotation matrix is simply the projection of the X1,Y1 frame onto the X2,Y2 frame. The first column of this rotation matrix will be the projection of the X1-axis onto the X2-axis and the Y2-axis. The second column is the projection of the Y1-axis onto the X2-axis and the Y2-axis. This gives us:
 
 ![rotation_matrix](https://miro.medium.com/max/364/1*hI-STyaLV9JoFe0ed2yLwA.png)
  
-And this is the python code to calculate the point:
+And thus the points expressed with respect to the X1,Y1 frame can be mapped to the X2,Y2 frame as follows:
+
+The python code to calculate the points:
 
 ```python
 import numpy as np 
 
 R = 0.15
-i = -0.15
-Rz = np.array([[0, -1], [1, 0]])
+RotMat = np.array([[0, 1], [-1, 0]])
 footprint = []
 
+i = -0.15
 while True:
 	if i > 0.15:
 		break
 
 	y= -np.sqrt(R**2 - i**2)
 
-	dotp = np.dot(np.transpose(np.array([round(i, 2), round(y, 2)])), Rz)
+	dotp = np.dot(RotMat, np.transpose(np.array([round(i, 2), round(y, 2)])))
 	footprint.append([dotp[0], dotp[1]])
         
         i += 0.01
