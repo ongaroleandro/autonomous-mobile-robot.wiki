@@ -4,7 +4,7 @@ Installing ROS melodic is pretty easy if you follow the [wiki](http://wiki.ros.o
 
 After installing ros we'll need to create a ROS workspace. Again, the ROS wiki has good [guide](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) on how to do this. Since we're not going to create other workspaces we can add this workspace to bashrc with `echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc`. 
 
-By using the previous command we will not have to type `source ~/catkin_ws/devel/setup.bash` everytime we open a terminal window.
+By using the previous command there is no need to type `source ~/catkin_ws/devel/setup.bash` each time we open a new terminal window.
 
 ## ROS on laptop
 The installation proces is almost exactly the same as the installation on the RPI. The differences with the RPI installation are that you need to install the Dekstop-Full version and that you don't need to create a workspace.
