@@ -75,7 +75,7 @@ sudo apt install ros-melodic-rtabmap-ros
 ## Testing RTABMAP
 Follow the [remote mapping tutorial](http://wiki.ros.org/rtabmap_ros/Tutorials/RemoteMapping).
 
-# Installing depthimage-to-laserscan
+# Installing depthimage_to_laserscan
 To convert the depthimage from the kinect we'll use the package `depthimage_to_laserscan`.
 Installing it also takes just one command:
 
@@ -84,7 +84,24 @@ sudo apt install ros-melodic-depthimage-to-laserscan
 ```
 *source: [dethimage_to_laserscan on the ROS wiki](http://wiki.ros.org/depthimage_to_laserscan)*
 
-# Installing teleop-twist-keyboard
+# Installing rosserial_arduino
+We'll be using an Arduino to control the motors of our robot. The communication between the RPI and the Arduino will be done with [rosserial_arduino](http://wiki.ros.org/rosserial_arduino). Install rosserial_arduino on the RPI with:
+```bash
+sudo apt install ros-melodic-rosserial-arduino
+sudo apt install ros-melodic-rosserial
+```
+To install the library for the Arduino IDE we have two options:
+
+ 1. Use the library manager in the Arduino IDE. Search for rosserial and install version 0.7.9. (because at the time of writing version 0.9.1 will give an error when compiling)
+ 2. Let rosserial_arduino make the library by running `rosrun rosserial_arduino make_libraries.py` on the RPI. This creates the folder `ros_lib` in your home directory. You need to copy this folder to the libraries folder of the arduino IDE. Follow the tutorial on the [rosserial ros wiki](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup) for more details. 
+
+We can test if rosserial_arduino is working by following the [Hello World example](http://wiki.ros.org/rosserial_arduino/Tutorials/Hello%20World). 
+
+  * **NB:** To run rosserial_arduino we use the command `rosrun rosserial_python serial_node.py /dev/ttyACM0`. The `/dev/ttyACM0` part may be different on your setup. Run `dmesg` in a terminal window while the arduino is connected to the RPI.
+
+*source: [rosserial_arduino on the ROS wiki](http://wiki.ros.org/rosserial_arduino)*
+
+# Installing teleop_twist_keyboard
 This package will give us the ability to move our robot with our keyboard.
 
 ```bash
