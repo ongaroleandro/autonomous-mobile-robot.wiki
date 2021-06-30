@@ -15,6 +15,7 @@
     * [Second iteration of python code](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Publishing-odometry-without-using-classes#second-iteration-of-python-code)
   * [Calculating the twist from odometry](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Publishing-odometry-without-using-classes#calculating-the-twist-from-odometry)
   * [Publishing odometry information](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Publishing-odometry-without-using-classes#publishing-odometry-information)
-* [Creating a map](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Creating-a-map)
+* [Robot footprint calculation](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Footprint-calculation)
+* [Creating a map with gmapping](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Creating-a-map)
   * [gmapping](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Creating-a-map#gmapping)
   * [Saving a map](https://github.com/ongaroleandro/autonomous-mobile-robot/wiki/Creating-a-map#saving-a-map)
