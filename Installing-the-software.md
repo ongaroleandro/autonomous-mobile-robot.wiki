@@ -93,7 +93,7 @@ sudo apt install ros-melodic-
 *source: [teleop_twist_keyboard on the ROS wiki](http://wiki.ros.org/teleop_twist_keyboard)*
 
 # Installing the navigation stack
-The navigation stack consist of several (20+) packages required for making a roboto move through the environment. Luckily for us we can install all of the packages with one command.
+The navigation stack consist of several (20+) packages required for making a robot move through the environment. Luckily for us we can install all of the packages with one command.
 
 ```bash
 sudo apt install ros-melodic-navigation
